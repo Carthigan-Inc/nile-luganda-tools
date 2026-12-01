@@ -1,0 +1,19 @@
+[project]
+name = "nile-luganda-tools"
+version = "1.1.0"
+description = "Generator, schema validator, and evaluation harness for the Nile-Luganda-Tools dataset (Carthigan Research)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [
+    { name = "Carthigan Research", email = "research@carthigan.com" },
+]
+keywords = ["luganda", "luglish", "tool-calling", "function-calling", "on-device-ai", "east-africa", "dataset"]
+dependencies = [
+    "pyarrow>=17.0.0",
+]
+
+[project.urls]
+Homepage = "https://carthigan.com/research"
+Dataset = "https://huggingface.co/datasets/carthigan-research/Nile-Luganda-Tools"
+Repository = "https://github.com/Carthigan-Inc/nile-luganda-tools"

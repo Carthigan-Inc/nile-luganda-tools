@@ -1,0 +1,11 @@
+# Generated dataset artifacts (published on Hugging Face)
+data/
+jsonl/
+review/
+
+# Evaluation outputs & Python cache
+results*.json
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
